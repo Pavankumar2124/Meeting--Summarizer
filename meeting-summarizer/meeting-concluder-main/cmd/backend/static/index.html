@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meeting Concluder</title>
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, post-check=0, pre-check=0" />
+  <script src="/tailwind-3.3.0.min.js"></script>
+  <script src="/main.js"></script>
+</head>
+<body class="bg-gray-100 min-h-screen font-sans">
+  <div class="container mx-auto p-8">
+    <h1 class="text-3xl mb-8">Meeting Concluder</h1>
+    <div>
+      <label for="devices">Select an audio device:</label>
+      <select id="devices" class="border rounded p-2"></select>
+    </div>
+    <div>
+      <div id="status" class="mt-4 text-gray-700"></div>
+      <div id="recordingIndicator" class="bg-red-500 w-4 h-4 rounded-full mt-4"></div>
+      <button id="recordBtn" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mt-4">Record</button>
+      <button id="stopBtn" class="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded mt-4" disabled>Stop</button>
+    </div>
+    <div id="result" class="mt-8"></div>
+    <div id="conclusion" class="conclusion"></div>
+    <button id="postToSlack" class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded mt-4" disabled>Post to Slack</button>
+  </div>
+</body>
+</html>
